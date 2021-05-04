@@ -4,6 +4,7 @@
 * https://github.com/solid/community-server/
 * https://github.com/solid/community-server-demos/
 * https://github.com/inrupt/generator-solid-react
+* https://github.com/solid/query-ldflex/
 
 # Related projects
 
