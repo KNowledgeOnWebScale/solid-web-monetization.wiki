@@ -13,3 +13,6 @@ Open protocol for clearing funds. Created with IP stack in mind.
 
 ## OAuth 2.0 [Rich Authorization Requests](https://datatracker.ietf.org/doc/html/draft-lodderstedt-oauth-rar-03) extension
 Fine grained control over resources like mandates, invoices, charges etc
+
+## [WebID OIDC spec](https://github.com/solid/webid-oidc-spec)
+WebID Profile authentication protocol info
